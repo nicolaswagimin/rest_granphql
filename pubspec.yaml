@@ -1,0 +1,25 @@
+name: rest_graphql
+description: "Proyecto Flutter usando REST y GraphQL."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^0.13.6
+  graphql_flutter: ^5.1.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
